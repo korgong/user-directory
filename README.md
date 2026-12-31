@@ -11,7 +11,7 @@ npm install
 npm run dev
 ```
 
-Open the URL printed by Vite. The directory supports search, status filtering and shareable user detail URLs such as `/people/1`.
+Open `http://localhost:3000/people`. Vite listens on `0.0.0.0:3000` for both development and preview. The directory supports search, status filtering and shareable user detail URLs such as `/people/1`.
 
 ## Commands
 

@@ -35,4 +35,14 @@ function userMockApi(): Plugin {
 
 export default defineConfig({
   plugins: [react(), userMockApi()],
+  server: {
+    host: '0.0.0.0',
+    port: 3000,
+    strictPort: true,
+  },
+  preview: {
+    host: '0.0.0.0',
+    port: 3000,
+    strictPort: true,
+  },
 })
